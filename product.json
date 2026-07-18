@@ -1,0 +1,34 @@
+{
+  "name": "AI Agency Ad Copy & Creative Brief Generator",
+  "version": "1.0.0",
+  "date": "2026-07-17",
+  "type": "CLI Tool",
+  "category": "Sales Enablement / Marketing",
+  "description": "Zero-dependency Python CLI tool generating platform-specific ad copy, headlines, CTAs, and creative briefs across 6 platforms (Google Ads, Meta/Facebook, LinkedIn, Twitter/X, TikTok, Email) and 15 industries.",
+  "features": [
+    "6 ad platforms: Google Ads, Meta/Facebook, LinkedIn, Twitter/X, TikTok, Email Marketing",
+    "15 industry profiles with tailored pain points, solutions, and audiences",
+    "Platform-specific character limits and format awareness",
+    "Multiple ad variants per platform (3-5 default)",
+    "Creative brief generation with campaign objectives, messaging, tone, and metrics",
+    "3 output formats: HTML (styled report), Markdown, CSV (ad platform import)",
+    "Interactive, batch, and sample modes",
+    "Zero dependencies (stdlib only)"
+  ],
+  "price_standalone": 14,
+  "price_bundle": 37,
+  "price_agency": 97,
+  "bundle_savings": "36% off $58",
+  "output_formats": ["HTML", "Markdown", "CSV"],
+  "dependencies": "None (stdlib only)",
+  "python_version": "3.8+",
+  "main_script": "ai_agency_ad_copy_generator.py",
+  "landing_page": "https://tennie321.github.io/ai-agency-ad-copy-generator/",
+  "usage_examples": [
+    "python ai_agency_ad_copy_generator.py --sample",
+    "python ai_agency_ad_copy_generator.py --interactive",
+    "python ai_agency_ad_copy_generator.py --batch --industry saas --platform google --count 5",
+    "python ai_agency_ad_copy_generator.py --industry ecommerce --platform meta --brief",
+    "python ai_agency_ad_copy_generator.py --list"
+  ]
+}
